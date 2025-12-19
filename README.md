@@ -1,34 +1,45 @@
-👋 Hi, I'm Nafi!
-Welcome to my GitHub!
+## 👋 Hello, I’m Nafi
 
-I'm a passionate developer currently pursuing Computer Science, with a strong interest in building real-world applications, exploring AI/ML, and creating user-focused experiences.
+I am a Computer Science student at **Toronto Metropolitan University (TMU)** with a strong focus on building production-oriented backend systems, developing scalable APIs, and exploring machine learning and AI.
 
-🌱 Currently Learning:
+My work emphasizes clean architecture, data integrity, and maintainable system design. I enjoy translating real-world requirements into well-structured software and continuously deepening my engineering skills across backend development, systems programming, and machine learning.
 
-Machine Learning & AI (Pytorch, TensorFlow)
+---
 
-Web Development (React, TailwindCSS)
+## 🔧 Technical Focus
 
-Systems Programming (C, C++)
+- **Backend Development:** FastAPI, REST APIs, PostgreSQL, SQLAlchemy  
+- **Infrastructure & Tooling:** Docker, Git, automated testing (Pytest)  
+- **Machine Learning:** PyTorch (actively learning), TensorFlow (foundational)  
+- **Frontend (Supporting):** React, Tailwind CSS  
+- **Systems Programming:** C, C++  
 
-💻 Recent Projects:
+---
 
-Tkinter Calculator: A multi-functional calculator built with Python and Tkinter, featuring an investment calculator and Matplotlib visualizations.
+## 💻 Selected Projects
 
-Paint App (Java Swing): A fully interactive drawing application with features like pen, shapes, and eraser tools, built using Java Swing and custom event handling.
+- **Project Management Tracker (Backend API)**  
+  A production-oriented project and task management backend built with FastAPI and PostgreSQL.  
+  Designed with relational data modeling, schema validation, automated testing, and a containerized development environment. Built to support future authentication, role-based access control, and frontend integration.
 
-Real Estate Website: Designed and developed a responsive website for a real estate development company using React and TailwindCSS.
+- **Paint Application (Java Swing)**  
+  A fully interactive drawing application featuring pen, shape, and eraser tools, implemented using Java Swing with custom event handling and rendering logic.
 
-🚀 Goals for 2025:
+- **Real Estate Website**  
+  A responsive website designed and developed for a real estate development company using React and Tailwind CSS, with a focus on layout, responsiveness, and usability.
 
-Build and deploy real-world ML projects.
+---
 
-Secure impactful internships and co-op experiences.
+## 🎯 Current Goals
 
-Grow as a full-stack and AI developer.
+- Build and deploy backend and machine learning–driven applications  
+- Strengthen expertise in system design, databases, and scalable architectures  
+- Secure impactful software engineering internships and co-op roles  
+- Continue developing toward backend- and AI-focused engineering positions  
 
-📫 How to reach me:
+---
 
-Email: nbinmostafa@gmail.com
+## 📫 Contact
 
-LinkedIn: www.linkedin.com/in/nbinmostafa
+- **Email:** nbinmostafa@gmail.com  
+- **LinkedIn:** https://www.linkedin.com/in/nbinmostafa  
