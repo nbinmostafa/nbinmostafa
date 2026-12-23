@@ -1,45 +1,23 @@
-## 👋 Hello, I’m Nafi
+# Nafi Bin Mostafa
 
-I am a Computer Science student at **Toronto Metropolitan University (TMU)** with a strong focus on building production-oriented backend systems, developing scalable APIs, and exploring machine learning and AI.
+Computer Science co-op student at Toronto Metropolitan University, interested in backend engineering, data systems, and applied machine learning.
 
-My work emphasizes clean architecture, data integrity, and maintainable system design. I enjoy translating real-world requirements into well-structured software and continuously deepening my engineering skills across backend development, systems programming, and machine learning.
+I enjoy building software that turns messy real-world requirements into reliable applications and interpretable data.
 
----
+## Selected projects
 
-## 🔧 Technical Focus
+| Project | What it demonstrates |
+| --- | --- |
+| [Project Management Tracker](https://github.com/nbinmostafa/project-management-tracker) | FastAPI, PostgreSQL, React, REST APIs, JWT authentication, owner-scoped data access and Kanban workflows |
+| [Music Recommender](https://github.com/nbinmostafa/Music-Recommender) | Python, pandas, scikit-learn, feature scaling, cosine similarity and K-means |
+| [Idol Dream Homes](https://github.com/nbinmostafa/idol-dream-home-website) | Responsive React interface, Tailwind CSS and client-facing web development |
 
-- **Backend Development:** FastAPI, REST APIs, PostgreSQL, SQLAlchemy  
-- **Infrastructure & Tooling:** Docker, Git, automated testing (Pytest)  
-- **Machine Learning:** PyTorch (actively learning), TensorFlow (foundational)  
-- **Frontend (Supporting):** React, Tailwind CSS  
-- **Systems Programming:** C, C++  
+## Technical interests
 
----
+- **Backend and data:** Python, SQL, FastAPI, PostgreSQL, Oracle Database, relational modelling
+- **Machine learning:** pandas, NumPy, scikit-learn, K-means and decision trees
+- **Software development:** Java, JavaScript, React, Git, Bash and Linux
 
-## 💻 Selected Projects
+Currently seeking software engineering, backend, data and machine learning internships and co-op opportunities.
 
-- **Project Management Tracker (Backend API)**  
-  A production-oriented project and task management backend built with FastAPI and PostgreSQL.  
-  Designed with relational data modeling, schema validation, automated testing, and a containerized development environment. Built to support future authentication, role-based access control, and frontend integration.
-
-- **Paint Application (Java Swing)**  
-  A fully interactive drawing application featuring pen, shape, and eraser tools, implemented using Java Swing with custom event handling and rendering logic.
-
-- **Real Estate Website**  
-  A responsive website designed and developed for a real estate development company using React and Tailwind CSS, with a focus on layout, responsiveness, and usability.
-
----
-
-## 🎯 Current Goals
-
-- Build and deploy backend and machine learning–driven applications  
-- Strengthen expertise in system design, databases, and scalable architectures  
-- Secure impactful software engineering internships and co-op roles  
-- Continue developing toward backend- and AI-focused engineering positions  
-
----
-
-## 📫 Contact
-
-- **Email:** nbinmostafa@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/nbinmostafa  
+[LinkedIn](https://www.linkedin.com/in/nbinmostafa) · [Email](mailto:nbinmostafa@gmail.com)
